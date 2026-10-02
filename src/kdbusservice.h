@@ -12,11 +12,13 @@
 
 #include <QObject>
 #include <QUrl>
+#include <concepts>
 #include <memory>
 
 #include <kdbusaddons_export.h>
 
 class KDBusServicePrivate;
+class QDBusAbstractAdaptor;
 
 /*!
  * \class KDBusService
@@ -143,6 +145,36 @@ public:
      * \c org.kde.kuiserver without the PID.
      */
     explicit KDBusService(StartupOptions options = Multiple, QObject *parent = nullptr);
+
+    /*!
+     * Creates a KDBusService and adds the specified adaptors to it.
+     *
+     * Instantiates a KDBusService as well as the specified \c Adaptors.
+     * Use this to export additional D-Bus interfaces alongside the interfaces
+     * provided by KDBusService on the /org/kde/applicationName path.
+     * Each adaptor must be subclass of QDBusAbstractAdaptor.
+     * \code
+     * class MyAdaptor : public QDBusAbstractAdaptor
+     * {
+     *  [...]
+     * };
+     * auto service = KDBusService::withExtraAdaptors<MyAdaptor>(KDBusService::Unique);
+     * \endcode
+     *
+     * \a options Startup options for the service.
+     * \sa KDBusService::KDBusService
+     * \since 6.34
+     */
+    template<std::derived_from<QDBusAbstractAdaptor>... Adaptors>
+    static KDBusService withExtraAdaptors(StartupOptions options, QObject *parent = nullptr)
+    {
+        return KDBusService(
+            options,
+            [](KDBusService *s) {
+                (new Adaptors(s), ...);
+            },
+            parent);
+    }
 
     /*!
      * Destroys this object (but does not unregister the application).
@@ -292,6 +324,7 @@ private:
     friend class KDBusServiceExtensionsAdaptor;
 
 private:
+    KDBusService(StartupOptions, void (*)(KDBusService *), QObject *);
     std::unique_ptr<KDBusServicePrivate> const d;
 };
 
