@@ -1,0 +1,56 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdbusaddons6_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: tools/kquitapp/kquitapp.cpp:19
+msgctxt "main|"
+msgid "Quit a D-Bus enabled application easily"
+msgstr "D-Bus qöllab-quvvatlaydigan ilovadan oson çiqiş"
+
+#: tools/kquitapp/kquitapp.cpp:21
+msgctxt "main|"
+msgid "Full service name, overrides application name provided"
+msgstr "Töliq xizmat nomi, körsatilgan ilova nomini almaştiradi"
+
+#: tools/kquitapp/kquitapp.cpp:24
+msgctxt "main|"
+msgid "Path in the D-Bus interface to use"
+msgstr "D-Bus interfeysida işlatiladigan yöl"
+
+#: tools/kquitapp/kquitapp.cpp:27
+msgctxt "main|"
+msgid "The name of the application to quit"
+msgstr "Çiqiladigan ilova nomi"
+
+#: tools/kquitapp/kquitapp.cpp:45
+#, qt-format
+msgctxt "main|"
+msgid "Application %1 could not be found using service %2 and path %3."
+msgstr "%2 xizmati va %3 yöli yordamida %1 ilovasi topilmadi."
+
+#: tools/kquitapp/kquitapp.cpp:52
+#, qt-format
+msgctxt "main|"
+msgid ""
+"Quitting application %1 failed. Error reported was:\n"
+"\n"
+"     %2 : %3"
+msgstr ""
+"%1 ilovasidan çiqib bölmadi. Qayd etilgan xatolik:\n"
+"\n"
+"     %2 : %3"
