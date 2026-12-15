@@ -1,9 +1,10 @@
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2024-01-27 12:06+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -39,7 +40,7 @@ msgstr "Programmas nosaukums, kuru izslēgt"
 #, qt-format
 msgctxt "main|"
 msgid "Application %1 could not be found using service %2 and path %3."
-msgstr "Nav atrasta programma „%1“, kas izmantotu servisu „%2“ un ceļu „%3“"
+msgstr "Nav atrasta programma „%1“, kas izmantotu servisu „%2“ un ceļu „%3“."
 
 #: tools/kquitapp/kquitapp.cpp:52
 #, qt-format
@@ -49,6 +50,6 @@ msgid ""
 "\n"
 "     %2 : %3"
 msgstr ""
-"Neizdevās izslēgt programmu „%1“. Ziņotā kļūda ir\n"
+"Neizdevās izslēgt programmu „%1“. Ziņotā kļūda ir:\n"
 "\n"
 "     %2 : %3"
