@@ -65,7 +65,7 @@ void KDEDModule::setModuleName(const QString &name)
         // qCDebug(KDBUSADDONS_LOG) << "registerObject() successful for" << d->moduleName;
         // Fix deadlock with Qt 5.6: this has to be delayed until the dbus thread is unlocked
         auto registeredSignal = [this, realPath]() {
-            moduleRegistered(realPath);
+            Q_EMIT moduleRegistered(realPath);
         };
         QMetaObject::invokeMethod(this, registeredSignal, Qt::QueuedConnection);
     }
