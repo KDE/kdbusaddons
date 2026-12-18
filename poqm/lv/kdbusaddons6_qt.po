@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -24,7 +24,8 @@ msgstr "Viegli iziet no programmas, kas izmanto „D-Bus“"
 msgctxt "main|"
 msgid "Full service name, overrides application name provided"
 msgstr ""
-"Pilns servisa nosaukums. Tam ir priekšroka pār norādīto programmas nosaukumu"
+"Pilns pakalpojuma nosaukums. Tam ir priekšroka pār norādīto programmas "
+"nosaukumu"
 
 #: tools/kquitapp/kquitapp.cpp:24
 msgctxt "main|"
@@ -40,7 +41,8 @@ msgstr "Programmas nosaukums, kuru izslēgt"
 #, qt-format
 msgctxt "main|"
 msgid "Application %1 could not be found using service %2 and path %3."
-msgstr "Nav atrasta programma „%1“, kas izmantotu servisu „%2“ un ceļu „%3“."
+msgstr ""
+"Nav atrasta programma „%1“, kas izmantotu pakalpojumu „%2“ un ceļu „%3“."
 
 #: tools/kquitapp/kquitapp.cpp:52
 #, qt-format
